@@ -14,6 +14,16 @@ Following systematic data extraction from a high-speed frame-by-frame collision 
 
 Consequently, the experimental validity of this study relies on monitoring the projectiles' localized temperature at the impact boundary. As demonstrated analytically, mitigating thermal noise and ensuring strict molecular stability remain mandatory parameters to validate the non-conservative energy balance.
 
+## Academic & Methodology Background
+
+This software serves as the official implementation companion of **Chapter Methods** of the preprint and of the technical textbook:
+Vector Field of the Velocity in Projectile Motion: Mathematical Modeling and Empirical Validation (Second Edition) available on **Amazon KDP**.
+
+**Second Edition: Expanded and Revised**  
+© 2026, Javier Hidalgo Fernández. All rights reserved.  
+**ISBN:** 979-81-9022-984-4  
+**D.L.:** CO 1437-2026  
+
 ## License and Intellectual Property
 
 This code repository is linked to the author's original research and is distributed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)** license. The theoretical content and equations that support this software are legally protected and registered with **Safe Creative**:
